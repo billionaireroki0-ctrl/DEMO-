@@ -1,0 +1,6 @@
+{
+  "name": "SANAP DENTAL CLINIC",
+  "description": "Affordable, gentle, and professional dental clinic in Nairobi, Kenya. View transparent dental prices in KES, explore services, and book appointments easily via WhatsApp on 0701140301.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
